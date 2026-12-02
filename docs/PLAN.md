@@ -23,7 +23,7 @@
   *Xong khi:* accuracy khớp với mô hình lượng tử hóa trong PyTorch.
 - [x] **Ngày 12 – Xuất file** (`model/export.py`): trọng số `.mem` (hex) vào `model/export/`, ~20 ảnh test kèm output từng tầng.
 - [x] **Ngày 13 – Ảnh thật.** Ảnh chụp/ảnh web resize 32×32 trong `model/real_images/<lớp>/`, đo accuracy.
-- [ ] **Ngày 14 – Báo cáo cho thầy.**
+- [x] **Ngày 14 – Báo cáo cho thầy.** Báo cáo giai đoạn 1 (LaTeX + PDF, 38 trang): `docs/bao_cao/BaoCao_GiaiDoan1_MoHinhPython.zip`.
 
 ## Ghi chú
 
